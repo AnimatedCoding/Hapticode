@@ -6,8 +6,7 @@ An iOS haptic explorer app for finding the prefect haptic.
 
 <h1>Try it!</h1>
 
-<s>Download it from the AppStore</s> (In review)
-Check it out on <a href="https://testflight.apple.com/join/r63Er1vz">TestFlight</a>
+Check it out on <a href="https://apps.apple.com/us/app/hapticode/id6797229127">the AppStore</a>
 <!-- Try it link here -->
 
 <h1>What does Hapticode have?</h1>
